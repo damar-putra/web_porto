@@ -18,3 +18,11 @@ mobileLinks.forEach(function (link) {
 // =========================================================
 // Tulis kode JavaScript tambahan kamu di bawah baris ini
 // =========================================================
+
+// 3. Tampilkan tahun berjalan di Footer
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// 4. Tampilkan pesan sapaan saat tombol di Hero diklik
+document.getElementById("greetBtn").addEventListener("click", function () {
+  alert("Halo! Terima kasih sudah mengunjungi portofolio saya.");
+});

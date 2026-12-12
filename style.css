@@ -1,6 +1,7 @@
 /* Memberi jarak atas saat klik menu navigasi agar tidak tertutup navbar sticky */
 html {
   scroll-padding-top: 80px;
+  scroll-behavior: smooth;
 }
 
 /* Mengatur font utama halaman */
